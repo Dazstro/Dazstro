@@ -8,7 +8,7 @@
 $\texttt{\color{#dfb8ff}" I really liek midnighttragedy!!!! "}$
   
 
-$\texttt{\color{##c08cff}MTC}$ or $\texttt{\color{##c08cff}MidnightTragedy}$ 𓏻 They/Shi
+$\texttt{\color{#c08cff}MTC}$ or $\texttt{\color{#c08cff}MidnightTragedy}$ 𓏻 They/Shi
   
 test
 
