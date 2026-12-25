@@ -4,11 +4,11 @@
 <img width="840" height="460" alt="image" src="https://github.com/user-attachments/assets/1dbf072c-ab9e-4f51-b094-1922c2c91630" />
 
 <details>
-<summary>$\texttt{\color{#d1f7ff}test}$ </summary>
-$\texttt{\color{#e8f8ff}" test "}$
+<summary>$\texttt{\color{#f0d1ff}Your moves aged like ancient wine!}$ </summary>
+$\texttt{\color{#dfb8ff}" I really liek midnighttragedy!!!! "}$
   
 
-$\texttt{\color{#d1f7ff}MTC}$ or $\texttt{\color{#d1f7ff}MidnightTragedy}$ 𓏻 They/Shi
+$\texttt{\color{##c08cff}MTC}$ or $\texttt{\color{##c08cff}MidnightTragedy}$ 𓏻 They/Shi
   
 test
 
