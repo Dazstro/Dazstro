@@ -4,6 +4,7 @@
 <img width="840" height="460" alt="image" src="https://github.com/user-attachments/assets/1dbf072c-ab9e-4f51-b094-1922c2c91630" />
 
 <summary>$\texttt{\color{#f0d1ff}your moves aged like ancient wine}$ </summary>
+<details>
 $\texttt{\color{#e8f8ff}" ok test "}$
 $\texttt{\color{#d1f7ff}MTC}$ or $\texttt{\color{#d1f7ff}MidnightTragedy}$ 𓏻 They/Shi
   
