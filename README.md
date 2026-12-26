@@ -3,15 +3,13 @@
 
 <img width="840" height="460" alt="image" src="https://github.com/user-attachments/assets/1dbf072c-ab9e-4f51-b094-1922c2c91630" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Kurale&duration=3000&pause=200&color=F0D1FF&center=true&vCenter=true&width=500&lines=I+am+selfish%2C+I+am+broken%2C+I+am+cruel.;I+am+all+the+things+they+might've+said+to+you.;Do+you+ever+think+of+me%2C+and+my+two+hands%2C;and+wonder+why%2C+they+never+soothed+your+fevers%3F;and+wonder+why%2C+they+never+tied+your+shoes%3F;and+wonder+why%2C+they+never+held+you+gently%3F;and+wonder+why%2C+they+never+had+the+chance+to+lose+you" alt="Typing SVG" /></a>
-
-$\texttt{\color{#151A72FF}✦ Never Love An Anchor.}$
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Kurale&duration=3000&pause=200&color=F0D1FF&center=true&vCenter=true&width=500&height=30&lines=I+am+selfish%2C+I+am+broken%2C+I+am+cruel.;I+am+all+the+things+they+might've+said+to+you.;Do+you+ever+think+of+me%2C+and+my+two+hands%2C;and+wonder+why%2C+they+never+soothed+your+fevers%3F;and+wonder+why%2C+they+never+tied+your+shoes%3F;and+wonder+why%2C+they+never+held+you+gently%3F;and+wonder+why%2C+they+never+had+the+chance+to+lose+you" alt="Typing SVG" /></a> $\texttt{\color{#2E3972FF}✦ Never Love An Anchor.}$
 <details>
 <summary>$\texttt{\color{#f0d1ff}Someone I loved, But never known}$ </summary>
-$\texttt{\color{#c08cff}" I really liek midnighttragedy!!!! "}$
+$\texttt{\color{#BBA0DFFF}" I really liek midnighttragedy!!!! "}$
   
 
-$\texttt{\color{#f0d1ff}MTC}$ or $\texttt{\color{#f0d1ff}MidnightTragedy}$ 𓏻 They/Shi
+$\texttt{\color{#9480DFFF}MTC}$ $\texttt{\color{##9480DFFF}or}$ $\texttt{\color{#9480DFFF}MidnightTragedy}$ 𓏻 $\texttt{\color{##9480DFFF}They/Shi}$ 
   
 test
 
