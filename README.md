@@ -16,7 +16,9 @@ $\texttt{\color{#9480DFFF}MTC}$ $\texttt{\color{##9480DFFF}or}$ $\texttt{\color{
 
 <img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/ee344c35-8566-4743-a3ca-552f94365777" />
  
-HAI I'm MTC, 
+HAI I'm MTC, nd I liek midnighttragedy!!!!! Im a SYS. wow.  What a shock go follow [@tragedymask](https://github.com/tragedymask) fur our collective sys account mya
+
+i hwabe a typigj quirk.  very fun.  honestly i hwave nyo idea wjat to say here.  umm
 
   </details>
 
