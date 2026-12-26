@@ -7,7 +7,8 @@
 <details>
 <summary>$\texttt{\color{#f0d1ff}Someone I loved, But never known}$ </summary>
 $\texttt{\color{#BBA0DFFF}" I really liek midnighttragedy!!!! "}$
-  
+
+  <img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/1128bc3d-d37a-4c6d-92ac-740d994fbb4e" />
 
 $\texttt{\color{#9480DFFF}MTC}$ $\texttt{\color{##9480DFFF}or}$ $\texttt{\color{#9480DFFF}MidnightTragedy}$ 𓏻 $\texttt{\color{##9480DFFF}They/Shi}$ 
   
